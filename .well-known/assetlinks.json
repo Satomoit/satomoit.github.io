@@ -1,1 +1,8 @@
-[]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.satomoit.cadernocolheita",
+        "sha256_cert_fingerprints": ["33:C1:0E:58:12:FC:73:8E:CC:C6:06:B0:AB:A2:E4:E4:EE:22:EE:B9:08:08:EA:97:BD:CA:EC:05:8A:D1:F3:0A"]
+      }
+    }]
